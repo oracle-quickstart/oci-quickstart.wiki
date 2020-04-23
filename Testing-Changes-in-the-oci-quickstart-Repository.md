@@ -2,7 +2,7 @@
 
 This is a brief write-up on how to test changes in the [oci-quickstart](https://github.com/oracle-quickstart/oci-quickstart) using a another repo which implements the oci-quickstart action.
 
-This tutorial uses [h2o repository](https://github.com/oracle-quickstart/oci-h2o) as an example. But any repo with implements the oci-quickstart actions would be suitable.
+This tutorial uses [h2o repository](https://github.com/oracle-quickstart/oci-h2o) as an example testing repo. But any repo with implements the oci-quickstart actions would be suitable.
 
 ## The Quick and Easy Way (but not clean) 
 
