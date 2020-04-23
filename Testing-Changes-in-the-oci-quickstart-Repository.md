@@ -43,7 +43,7 @@ $> git checkout -b testing_branch
 $> git commit -am "Updated feature" ; git push origin <name_of_branch>
 ```
 
-The changes to marketplace.yaml are as follows:
+How to update marketplace.yml file...
 ```diff
  on:
    push:
