@@ -4,7 +4,7 @@ This is a brief write-up on how to test changes in the [oci-quickstart](https://
 
 This tutorial uses [h2o repository](https://github.com/oracle-quickstart/oci-h2o) as an example testing repo. But any repo with implements the oci-quickstart actions would be suitable.
 
-## The Quick and Easy Way (but not clean) 
+## 1. The Quick and Easy Way (but not clean) 
 
 The intuitive way, but not clean way, to make and test changes in the oci-quickstart repository is to simply make the desired changes, commit/push to master, then make an inconsequential change to a repo that runs the oci-quickstart actions (eg h2o) and see if the workflow passes. Programmatically this would be done similar to as follows:
 
@@ -21,7 +21,7 @@ $> git pull origin master
 $> echo " " >> LICENSE ; git commit -am "Trigger workflow" ; git push
 ```
 
-## The More Complicated Way (but cleaner)
+## 2. The More Complicated Way (but cleaner)
 
 The more complicated way, but cleaner way, is to follow the standard git software development model using pull requests. This involves creating a branch in the quickstart repo, making the desired changes, commit/push branch to origin, followed by pull request:
 
